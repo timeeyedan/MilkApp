@@ -1,0 +1,18 @@
+export const ROUTES = {
+  login: '/login',
+  forgotPassword: '/forgot-password',
+  dashboard: '/dashboard',
+  deliveries: '/deliveries',
+  customers: '/customers',
+  customerAdd: '/customers/add',
+  milkPacks: '/milk-packs',
+  milkPackAdd: '/milk-packs/add',
+  extraMilk: '/extra-milk',
+  extraMilkAdd: '/extra-milk/add',
+  billing: '/billing',
+  payments: '/payments',
+  paymentAdd: '/payments/add',
+  outstanding: '/outstanding',
+  reports: '/reports',
+  settings: '/settings',
+} as const;
